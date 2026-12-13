@@ -1,0 +1,20 @@
+{
+  "name": "happybase",
+  "package": "happybase",
+  "version": "1.0.0",
+  "title": "مكتبة happybase للغة APL",
+  "description": "مكتبة happybase للغة APL. كلمات عربية للغة APL تلف حزمة happybase.",
+  "entry": "happybase_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "happybase"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "happybase"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-happybase"
+}
